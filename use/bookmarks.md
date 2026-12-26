@@ -235,7 +235,7 @@ ZLibrary-https://getzlib.com/
 熊猫搜书-https://xmsoushu.com/
 WeLib-https://zh.welib.org/
 时光图书馆-https://atimebook.com/
-安娜的档案-https://annas-archive.is/zh-cn
+
 古登堡-https://www.gutenberg.org/
 鸠摩搜索-https://www.jiumodiary.com/
 恩京的书房-https://www.enjing.net/
@@ -355,17 +355,20 @@ GitHub 官方组织主页-https://github.com/github
 
 GitHub-https://githuBlogb.com
 StackOverflow-https://stackoverflow.com
-哔哩哔哩-https://search.bilibili.com
+Reddit-https://www.reddit.com/
+Medium-https://medium.com/
+Hacker News-https://news.ycombinator.com/
+Discord-https://discord.com/
+Quora-https://www.quora.com/
+
 sdk-https://www.sdk.cn/
 helloGithub-https://hellogithub.com/
 Futurism-https://futurism.com/
 Substack-https://substack.com/@substack
 掘金-https://juejin.cn/
 Stack Overflow Questions-https://stackoverflow.com/questions
-Hacker News-https://news.ycombinator.com/
+
 Gitee 码云-https://gitee.com/
-Discord-https://discord.com/
-Quora-https://www.quora.com/
 
 52im 即时通讯开发网-http://www.52im.net/
 A姐分享-https://www.ahhhhfs.com/
@@ -517,6 +520,22 @@ HowtoForge 教程-https://www.howtoforge.com/tutorials/
 
 GNU/Linux 文档（中文）-https://gnu-linux.readthedocs.io/zh/latest/index.html
 
+how2j-https://how2j.cn/
+
+
+
+InfoWorld Java-https://www.infoworld.com/java/ 
+
+BeginnersBook Java 教程-https://beginnersbook.com/java-tutorial-for-beginners-with-examples/ 
+
+ADN Java Interview-https://adnjavainterview.blogspot.com/ 
+
+CodeRanch Java College Wiki-https://coderanch.com/wiki/718820/Java-College 
+
+Oracle Java 官方教程-https://docs.oracle.com/javase/tutorial/
+
+Java 官方学习指南-https://dev.java/learn/
+
 ## 招聘与求职
 国家大学生就业服务平台-https://www.ncss.cn/
 国资央企招聘平台-https://cujiuye.iguopin.com/
@@ -555,6 +574,7 @@ BOSS直聘-https://www.zhipin.com/
 
 
 ## 编程练习与算法
+TopCoder-https://www.topcoder.com/
 AtCoder-https://atcoder.jp/
 CodeWars-https://www.codewars.com/
 Exercism-https://exercism.org/zh-CN
